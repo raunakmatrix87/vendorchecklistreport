@@ -1,0 +1,41 @@
+{
+    "fileName": "id_1772097912897_464_propertyChange",
+    "fileType": "change",
+    "changeType": "propertyChange",
+    "moduleName": "",
+    "reference": "com.sap.vendorchecklistreport",
+    "packageName": "",
+    "content": {
+        "property": "showTablePersonalisation",
+        "newValue": true
+    },
+    "selector": {
+        "id": "com.sap.vendorchecklistreport::sap.suite.ui.generic.template.ListReport.view.ListReport::YI_CDS_VENDOR_OPEN_ITEMS--listReport",
+        "idIsLocal": false,
+        "type": "sap.ui.comp.smarttable.SmartTable"
+    },
+    "layer": "CUSTOMER_BASE",
+    "texts": {},
+    "namespace": "apps/com.sap.vendorchecklistreport/changes/",
+    "projectId": "",
+    "creation": 1772097912897,
+    "originalLanguage": "",
+    "support": {
+        "generator": "changeUtils: SAPFioriTools",
+        "service": "",
+        "user": "",
+        "sapui5Version": "1.108.38",
+        "sourceChangeFileName": "",
+        "compositeCommand": ""
+    },
+    "oDataInformation": {},
+    "dependentSelector": {},
+    "validAppVersions": {
+        "from": "0.0.1",
+        "to": "0.0.1",
+        "creation": "0.0.1"
+    },
+    "jsOnly": false,
+    "variantReference": "",
+    "appDescriptorChange": false
+}

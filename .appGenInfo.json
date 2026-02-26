@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Feb 14 2026 19:24:30 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://fiorisbx.danfoss.net:443/sap/opu/odata/sap/YFPI_VENDOR_OPEN_ITEMS_NEW",
+    "appName": "vendorchecklistreport",
+    "appTitle": "Vendor Check List",
+    "appDescription": "Vendor Check List",
+    "appNamespace": "com.sap",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.108.38",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.2",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "YI_CDS_VENDOR_OPEN_ITEMS"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
